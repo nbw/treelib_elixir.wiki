@@ -18,7 +18,7 @@ Resolution
 You can clear the build cache for an app using the following commands:
 ```
 $ heroku plugins:install heroku-builds
-$ heroku builds:cache:purge -a appname
+$ heroku builds:cache:purge -a treelib
 ```
 The cache will be rebuilt on the next deploy. If you do not have any new code to deploy, you can push an empty commit.
 ```
